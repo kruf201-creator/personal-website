@@ -1,0 +1,23 @@
+:root {
+  --bg: #111110;
+  --panel: #1b1b19;
+  --fg: #f2efe6;
+  --muted: #aaa89e;
+  --line: #393833;
+  --accent: #e9ff49;
+  --title: Impact, 'Arial Narrow', 'Liberation Sans Narrow', sans-serif;
+  --body: Arial, 'Apple SD Gothic Neo', sans-serif;
+  --mono: 'Courier New', monospace;
+  --body-size: 15px;
+  --gutter: clamp(18px, 4.45vw, 80px);
+  --space: clamp(40px, 6vw, 100px);
+  --gap: clamp(12px, 2vw, 28px);
+  --cover: 1 / 1;
+  --hero-ratio: 5 / 3;
+  --hero-size: clamp(56px, 9.55vw, 170px);
+  --heading-size: clamp(35px, 5vw, 76px);
+  --page-title-size: clamp(47px, 9vw, 135px);
+  --button-radius: 0px;
+  --card-radius: 0px;
+  --player-height: 76px;
+}
