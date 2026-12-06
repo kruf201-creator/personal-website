@@ -1,0 +1,19 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+.env*
+playwright-report/
+test-results/
+
+# 로컬 배포 연결, 인증 자료, 편집기 및 OS 파일
+.vercel/
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+.DS_Store
+Thumbs.db
+npm-debug.log*
